@@ -25,8 +25,11 @@ Dashboard analítico desenvolvido com Streamlit, PostgreSQL e Plotly para monito
 - Interface moderna em tema escuro
 
 ## 📷 Preview
-
-Adicione aqui screenshots do projeto.
+![Dashboard](screenshots/dashboard1.png)
+![Dashboard](screenshots/dashboard2.png)
+![Dashboard](screenshots/dashboard3.png)
+![Dashboard](screenshots/dashboard4.png)
+![Dashboard](screenshots/dashboard5.png)
 
 ## 🛠️ Como executar
 
@@ -88,7 +91,7 @@ def get_connection():
 
 ## 👨‍💻 Autores
 
-Thiago Borges
+Thiago Borges,
 Kessedy Rodrigues
 =======
 # DashboardBarbeariaKPI
