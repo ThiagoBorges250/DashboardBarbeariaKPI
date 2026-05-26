@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ✂️ Dashboard KPI para Barbearia
 
 Dashboard analítico desenvolvido com Streamlit, PostgreSQL e Plotly para monitoramento de KPIs de uma barbearia.
@@ -89,3 +90,6 @@ def get_connection():
 
 Thiago Borges
 Kessedy Rodrigues
+=======
+# DashboardBarbeariaKPI
+>>>>>>> b0c24442f85f511b9c11db9cdbc189139377d9b2
