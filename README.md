@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ✂️ Dashboard KPI para Barbearia
 
 Dashboard analítico desenvolvido com Streamlit, PostgreSQL e Plotly para monitoramento de KPIs de uma barbearia.
@@ -42,7 +41,7 @@ git clone https://github.com/ThiagoBorges250/DashboardBarbeariaKPI
 ### 2. Entre na pasta
 
 ```bash
-cd dashboard-barbearia-kpi
+cd DashboardBarbeariaKPI
 ```
 
 ### 3. Instale as dependências
@@ -63,18 +62,7 @@ streamlit run app.py
 
 O projeto utiliza PostgreSQL.
 
-Configure as credenciais no arquivo:
-
-```python
-def get_connection():
-    return psycopg2.connect(
-        host="localhost",
-        database="Trabalho_KPI",
-        user="postgres",
-        password="SUA_SENHA",
-        port="5432",
-    )
-```
+Configure as credenciais localmente por variáveis de ambiente (arquivo `.env`, fora do Git) e nunca versione senhas no repositório.
 
 ---
 
@@ -93,6 +81,3 @@ def get_connection():
 
 Thiago Borges,
 Kessedy Rodrigues
-=======
-# DashboardBarbeariaKPI
->>>>>>> b0c24442f85f511b9c11db9cdbc189139377d9b2
